@@ -1,0 +1,10 @@
+# 忽略 logs 文件夹
+logs/
+
+# 可选：也可以忽略其他常见文件
+*.class
+*.log
+.idea/
+.vscode/
+target/
+node_modules/
